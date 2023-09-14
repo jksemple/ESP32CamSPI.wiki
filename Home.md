@@ -28,7 +28,7 @@ MCP23SXX will run at 5v but as SD-cards will not it is probably better to run it
 regulator connected to the ESP32Cam 5v supply and powering the MCP23SXX (pin 18) is prudent.
 
 **Wiring**
-
+ 
 If GPIO12 is allocated as its CS the necessary connections are:
 
 ESP32CAM : MCP23SXX
@@ -43,6 +43,7 @@ GPIO2    : pin 3 MISO
 Attach an LED and a 120ohm resistor between each MCP23SXX GPIO and ground to see the example code working
 
 **Notes on the code**
+
 As the SPI pins in use are not the same as the default pins for either VSPI or HSPI the sketch needs to specify the SPI pins required explicitly
 but this can be done when initialising the default SPI object in setup(). It is not necessary to create new SPI objects.
 
