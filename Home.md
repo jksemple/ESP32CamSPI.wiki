@@ -28,6 +28,7 @@ MCP23SXX will run at 5v but as SD-cards will not it is probably better to run it
 regulator connected to the ESP32Cam 5v supply and powering the MCP23SXX (pin 18) is prudent.
 
 **Wiring**
+
 If GPIO12 is allocated as its CS the necessary connections are:
 
 ESP32CAM : MCP23SXX
