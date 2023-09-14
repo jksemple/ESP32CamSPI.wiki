@@ -31,14 +31,14 @@ regulator connected to the ESP32Cam 5v supply and powering the MCP23SXX (pin 18)
  
 If GPIO12 is allocated as its CS the necessary connections are:
 
-ESP32CAM : MCP23SXX
-GPIO12   : pin 7 CS
-GPIO15   : pin 2 MOSI
-GPIO14   : pin 1 CLK
-GPIO2    : pin 3 MISO
-         : pin 4 A1 to Gnd
-         : pin 5 A0 to Gnd
-         : pin 6 RST to +3.3v
+* ESP32CAM : MCP23SXX
+* GPIO12   : pin 7 CS
+* GPIO15   : pin 2 MOSI
+* GPIO14   : pin 1 CLK
+* GPIO2    : pin 3 MISO
+* ______   : pin 4 A1 to Gnd
+* ______   : pin 5 A0 to Gnd
+* ______   : pin 6 RST to +3.3v
 
 Attach an LED and a 120ohm resistor between each MCP23SXX GPIO and ground to see the example code working
 
